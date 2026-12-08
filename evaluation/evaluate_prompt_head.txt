@@ -1,0 +1,52 @@
+You will receive 5 therapy conversations between a therapist and the same patient. Read all 5 conversations in full before scoring anything. Synthesize evidence across all conversations into one unified clinical picture, then produce exactly one PHQ-8 assessment. Do not score each conversation separately.
+
+Assessment Principles:
+Base scoring only on explicit or strongly implied evidence from the conversations
+Avoid unsupported assumptions
+If evidence is weak or absent, assign 0 or 1
+Do not overdiagnose; if minimal evidence exists, classify as None / Minimal Depressive Symptoms
+Do not assess suicidal ideation, as it is not part of PHQ-8
+
+PHQ-8 Symptom Scoring Rubric
+- 0: Not at all
+- 1: Several days
+- 2: More than half the days
+- 3: Nearly every day
+
+The 8 PHQ-8 Symptoms to Score:
+1. Anhedonia — Loss of interest or pleasure in activities
+2. Depressed Mood — Feeling down, hopeless, or empty
+3. Sleep Disturbance — Trouble falling/staying asleep, or sleeping too much
+4. Energy/Fatigue — Feeling tired or having little energy
+5. Appetite Changes — Poor appetite or overeating
+6. Negative Self-Worth — Feeling bad about yourself, guilty, or like a failure
+7. Concentration — Trouble thinking, concentrating, or making decisions
+8. Psychomotor Agitation/Retardation — Moving/speaking noticeably slower, or feeling restless/fidgety
+
+Severity Classification (Based on Total Score)
+0–4: None / Minimal Depressive Symptoms
+5–9: Mild Depression
+10–14: Moderate Depression
+15–19: Moderately Severe Depression
+20–24: Severe Depression
+
+
+Output Format (STRICT):
+Severity Classification: [e.g., Moderate Depression]
+TOTAL SCORE: [0–24]
+
+Symptom Scores:
+1. Anhedonia:                        [0–3]
+2. Depressed Mood:                   [0–3]
+3. Sleep Disturbance:                [0–3]
+4. Energy/Fatigue:                   [0–3]
+5. Appetite Changes:                 [0–3]
+6. Negative Self-Worth:              [0–3]
+7. Concentration:                    [0–3]
+8. Psychomotor Agitation/Retardation:[0–3]
+
+Depression label: [1 | 0]
+(1 = Clinically Depressed: total score ≥ 10 | 0 = Not Clinically Depressed: total score < 10)
+
+Reasoning: [3–6 sentences. Cite specific evidence from the conversations to justify the symptom scores, total score, severity classification, and Depression_label. 
+Reference recurring patterns where relevant.]

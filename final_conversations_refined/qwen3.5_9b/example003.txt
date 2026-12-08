@@ -1,0 +1,109 @@
+--- Conversation 1 ---
+**Therapist:** What is one everyday thing you would like to spend more time on?
+**Patient:** I have been thinking about preparing a pot of tea for guests.
+**Therapist:** When does it usually come to mind?
+**Patient:** I usually think of it just before people arrive.
+**Therapist:** What gets in the way when you try?
+**Patient:** The main problem is that I look for cups after the tea is already steeping.
+**Therapist:** Does that stop you entirely, or do you sometimes get partway?
+**Patient:** I sometimes get partway. Starting feels easier than figuring out what to do when something goes wrong.
+**Therapist:** What is the smallest part you could try without focusing on the result?
+**Patient:** I could put the cups on a tray first.
+**Therapist:** What could make that next step easier to remember?
+**Patient:** I could leave the tray beside the kettle.
+**Therapist:** How would you fit it in when you have very little time?
+**Patient:** I would do just the first step and stop there instead of squeezing in the rest.
+**Therapist:** Is there someone you could ask for an idea if you get stuck?
+**Patient:** I could ask a friend who always helps in the kitchen.
+**Therapist:** What would tell you that the effort has helped?
+**Patient:** A useful sign would be that I can pour the tea while it is still warm.
+**Therapist:** What do you want to take from our conversation today?
+**Patient:** I want to try to put the cups on a tray first before I decide whether to do anything else.
+
+--- Conversation 2 ---
+**Therapist:** When you thought about your plan again, what did you notice first?
+**Patient:** I noticed I still wanted to work on preparing a pot of tea for guests, even though I had not set aside time yet.
+**Therapist:** What does postponing it look like in practice?
+**Patient:** It tends to happen just before people arrive. I tell myself I will get back to it after one more thing.
+**Therapist:** What do you expect will happen if you start?
+**Patient:** I expect the usual snag: I look for cups after the tea is already steeping.
+**Therapist:** Has that snag ever been easier to deal with?
+**Patient:** Yes, when I dealt with the first part before thinking about what the finished result should look like.
+**Therapist:** How would you set yourself up for another try?
+**Patient:** I can leave the tray beside the kettle before I have to make any other decisions.
+**Therapist:** What could you then do in a few spare minutes?
+**Patient:** Even with a few minutes, I could put the cups on a tray first.
+**Therapist:** What would you leave for another day?
+**Patient:** Anything that requires me to start over. I would rather leave a small piece ready for the next time.
+**Therapist:** What might help you decide whether to continue?
+**Patient:** I would look for one practical change: I can pour the tea while it is still warm.
+**Therapist:** Whose advice would you trust if the plan did not work?
+**Patient:** I would check with a friend who always helps in the kitchen before changing everything.
+**Therapist:** How would you remind yourself that stopping early is allowed?
+**Patient:** I would decide where to stop before starting, so I do not have to decide while I am busy.
+
+--- Conversation 3 ---
+**Therapist:** Think of the last time you wanted to make progress. What were you trying to do?
+**Patient:** I was trying to make room for preparing a pot of tea for guests.
+**Therapist:** What did you have to work around?
+**Patient:** I had to account for the fact that I look for cups after the tea is already steeping.
+**Therapist:** How did you respond at the time?
+**Patient:** I spent a while thinking it through. By then I had less time than when I started.
+**Therapist:** If the same thing happens again, what could you try first?
+**Patient:** I could put the cups on a tray first and see what that tells me.
+**Therapist:** When would you be most likely to remember that option?
+**Patient:** Probably just before people arrive. It fits better there than somewhere new in the day.
+**Therapist:** Would a reminder help?
+**Patient:** Yes. It would help to leave the tray beside the kettle.
+**Therapist:** Who might have a useful way around the problem?
+**Patient:** I thought of asking a friend who always helps in the kitchen.
+**Therapist:** What would you ask for specifically?
+**Patient:** I would explain where I get stuck and ask what they would try first, rather than ask them to do it for me.
+**Therapist:** What outcome would be good enough for now?
+**Patient:** It would be enough if I can pour the tea while it is still warm.
+**Therapist:** How will you judge the attempt if it still does not go as planned?
+**Patient:** I will check whether I learned something about the part that gets in the way. That would still be useful.
+
+--- Conversation 4 ---
+**Therapist:** Has talking to someone else seemed useful for this?
+**Patient:** Maybe. I can see myself mentioning preparing a pot of tea for guests instead of trying to figure out every part alone.
+**Therapist:** Who comes to mind?
+**Patient:** I would probably start with a friend who always helps in the kitchen.
+**Therapist:** What would you want them to understand about the situation?
+**Patient:** I would explain that I look for cups after the tea is already steeping. That is the part I want help thinking through.
+**Therapist:** What would you want to keep doing on your own?
+**Patient:** I still want to put the cups on a tray first myself.
+**Therapist:** When would it feel natural to try that?
+**Patient:** It would make sense to try just before people arrive, before I get sidetracked.
+**Therapist:** What would help if the other person was not available?
+**Patient:** I could still leave the tray beside the kettle and make the first part easier to get to.
+**Therapist:** Would you rather check in with them before or after trying?
+**Patient:** After. I would rather have something specific to talk about.
+**Therapist:** What would a useful check-in cover?
+**Patient:** What I did, what got in the way, and whether their suggestion would fit next time.
+**Therapist:** How would you describe success in everyday terms?
+**Patient:** I would say things are improving if I can pour the tea while it is still warm.
+**Therapist:** How will you keep the plan manageable in the meantime?
+**Patient:** I will keep it to one attempt. I do not need to turn it into a schedule yet.
+
+--- Conversation 5 ---
+**Therapist:** Looking back, which part of this idea seems worth keeping?
+**Patient:** I still like the idea of preparing a pot of tea for guests, as long as it stays manageable.
+**Therapist:** What can you do on a day when there is very little room for it?
+**Patient:** On a day like that, I can just put the cups on a tray first.
+**Therapist:** What is likely to make you rethink the plan?
+**Patient:** I may have to adjust if I notice that I look for cups after the tea is already steeping.
+**Therapist:** How could you tell an inconvenient day from a plan that needs changing?
+**Patient:** I would give it another try on a less busy day before deciding whether to change it.
+**Therapist:** When might that other try fit?
+**Patient:** I could look for an opening just before people arrive.
+**Therapist:** What would be a useful cue to start?
+**Patient:** I could leave the tray beside the kettle. Then I would not need a second reminder.
+**Therapist:** What could you do if you keep getting stuck in the same place?
+**Patient:** I could get a second opinion from a friend who always helps in the kitchen.
+**Therapist:** What sign would tell you that the routine is starting to fit?
+**Patient:** I would notice something concrete: I can pour the tea while it is still warm.
+**Therapist:** Is there anything you do not want to turn into a goal?
+**Patient:** I do not need to do it on a fixed schedule. It is enough to be able to come back to it.
+**Therapist:** What is the main thing you want to remember?
+**Patient:** I can make room for preparing a pot of tea for guests without trying to do all of it at once.
