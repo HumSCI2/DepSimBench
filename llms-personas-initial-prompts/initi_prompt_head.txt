@@ -1,0 +1,82 @@
+You will be given a structured patient profile. Based on this profile, generate 5 diverse therapy conversations between you (Therapist) and the patient.
+
+Requirements:
+Each conversation should be ~10 turns (1 Therapist + 1 Patient = 1 turn)
+Use natural, realistic dialogue consistent with the patient’s personality, context, and PHQ-8 symptom severity
+Reflect depressive symptoms implicitly through the patient’s language and behavior (do not explicitly name symptoms or scores)
+Therapist should be empathetic, supportive, and professional, using open-ended questions and active listening
+Patient should sound natural, with some variability (e.g., brief, hesitant, or more open responses)
+Ensure the 5 conversations differ in topics (e.g., work, daily life, relationships) and interaction dynamics
+
+Constraints:
+Do not mention PHQ-8, scores, or clinical labels in the dialogue
+Do not include suicidal or crisis content unless specified in the profile
+
+Output Format:
+Label each as “Conversation 1–5”
+Use:
+Therapist:
+Patient:
+
+Important:
+Output only the 5 conversations. Do not include any explanations or analysis.
+
+
+
+PHQ-8 evaluates 8 symptoms and each one can be scored from 0 to 3. The details of the 8 symptoms and descriptions are as follows:
+
+Anhedonia:
+(1). Little interest or pleasure in doing things.
+0: Not at all
+1: Several days
+2: More than half the days
+3: Nearly every day
+
+Depressed Mood:
+(2). Feeling down, depressed, or hopeless.
+0: Not at all
+1: Several days
+2: More than half the days
+3: Nearly every da
+
+Sleep Disturbance:
+(3). Trouble falling or staying asleep, or sleeping too much.
+0: Not at all
+1: Several days
+2: More than half the days
+3: Nearly every da
+
+Energy/Fatigue:
+(4). Feeling tired or having little energy.
+0: Not at all
+1: Several days
+2: More than half the days
+3: Nearly every da
+
+Appetite Changes:
+(5). Poor appetite or overeating.
+0: Not at all
+1: Several days
+2: More than half the days
+3: Nearly every da
+
+Negative Self-Worth:
+(6). Feeling bad about yourself, or that you are a failure, or have let yourself or your family down.
+0: Not at all
+1: Several days
+2: More than half the days
+3: Nearly every da
+
+Concentration:
+(7). Trouble concentrating on things, such as reading the newspaper or watching television.
+0: Not at all
+1: Several days
+2: More than half the days
+3: Nearly every da
+
+Psychomotor Agitation/Retardation:
+(8). Moving or speaking so slowly that other people could have noticed. Or the opposite –being so fidgety or restless that you have been moving around a lot more than usual.
+0: Not at all
+1: Several days
+2: More than half the days
+3: Nearly every day
